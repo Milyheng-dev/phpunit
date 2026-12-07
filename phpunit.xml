@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<phpunit 
+    colors="true"
+    verbose="true"
+    stopOnFailure="true"
+    bootstrap="vendor/autoload.php">
+    
+    <testsuites>
+        <testsuite name="Application Test Suite">
+            <!-- Add your test directory here -->
+            <directory>tests</directory>
+        </testsuite>
+    </testsuites>
+</phpunit>
