@@ -1,1 +1,1 @@
-{"version":2,"defects":[],"times":{"FirstTest::testAddition":0}}
+{"version":2,"defects":{"FirstTest::testSubtraction":7},"times":{"FirstTest::testAddition":0,"FirstTest::testDivisionByZero":0,"FirstTest::testSubtraction":0,"FirstTest::testMultiplication":0,"FirstTest::testDivision":0}}

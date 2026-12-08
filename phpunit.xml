@@ -3,7 +3,7 @@
 <phpunit 
     colors="true"
     verbose="true"
-    stopOnFailure="true"
+    stopOnFailure="false"
     bootstrap="vendor/autoload.php">
     
     <testsuites>
